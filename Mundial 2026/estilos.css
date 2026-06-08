@@ -1,0 +1,143 @@
+/* --- PROPIEDADES GENERALES Y BACKGROUND --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Fondo general */
+    color: #333333;
+}
+
+/* --- ENCABEZADO Y TEXTO --- */
+header {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Fondo degradado */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: #00adb5;
+    margin: 5px 0 15px 0;
+}
+
+/* --- NAVEGACIÓN (NAV) --- */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #00adb5;
+}
+
+/* --- LAYOUT: OBLIGATORIO FLEXBOX --- */
+.contenedor-principal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- TARJETAS, BORDES Y FONDOS --- */
+.tarjeta-info, .tarjeta-imagen, .enlaces-interes {
+    background-color: #ffffff;
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 8px; /* Propiedad de Borde */
+    border-left: 5px solid #00adb5; /* Borde de énfasis */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilización de Imágenes */
+.tarjeta-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* --- BUTTONS --- */
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #02848a;
+}
+
+/* --- LISTAS CON LINKS --- */
+.enlaces-interes {
+    max-width: 1040px;
+    margin: 0 auto 30px auto;
+}
+
+.enlaces-interes ul {
+    padding-left: 20px;
+}
+
+.enlaces-interes li {
+    margin: 10px 0;
+}
+
+.enlaces-interes a {
+    color: #203a43;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.enlaces-interes a:hover {
+    text-decoration: underline;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0f2027;
+    color: #a0aab2;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 0.9rem;
+    border-top: 3px solid #00adb5;
+}
+
+footer strong {
+    color: #ffffff;
+}
+
